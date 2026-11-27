@@ -32,8 +32,9 @@ public class HWSpawnerClient implements ClientModInitializer {
                         if (blockEntity instanceof SpawnerBlockEntity) {
                             BlockPos pos = blockEntity.getBlockPos();
                             if (foundSpawners.add(pos)) {
-                                client.player.sendSystemMessage(
-                                    Component.literal("§a[HW] Найден спавнер: §f" + pos.getX() + " " + pos.getY() + " " + pos.getZ())
+                                client.player.displayClientMessage(
+                                    Component.literal("§a[HW] Найден спавнер: §f" + pos.getX() + " " + pos.getY() + " " + pos.getZ()),
+                                    false
                                 );
                             }
                         }
