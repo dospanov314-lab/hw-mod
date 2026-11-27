@@ -69,7 +69,7 @@ public class HWSpawnerClient implements ClientModInitializer {
             float scaleFactor = (float) (screenHeight / (2.0 * Math.tan(Math.toRadians(fov / 2.0))));
 
             Camera camera = client.gameRenderer.getMainCamera();
-            Vec3 camPos = camera.getPosition();
+            Vec3 camPos = camera.position();
             Quaternionf invRot = new Quaternionf(camera.rotation()).conjugate();
 
             for (BlockPos pos : activeSpawners) {
